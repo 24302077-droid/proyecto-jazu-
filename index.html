@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paraíso Jazu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>PARAÍSO JAZU</h1>
+
+        <nav>
+            <a onclick="mostrar('inicio')">INICIO</a>
+            <a onclick="mostrar('blog')">BLOG</a>
+            <a onclick="mostrar('tienda')">TIENDA</a>
+            <a onclick="mostrar('carrito')">CARRITO</a>
+            <a onclick="mostrar('registro')">REGISTRO</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="pagina">
+            <h2>Armonía, esencia y vida</h2>
+
+            <img src="floreria jazu.jpg" class="img-inicio">
+
+            <p>
+                Las plantas tienen vida, escuchan, sienten, respiran y se adaptan al entorno.
+                Son compañeras silenciosas que transforman el ambiente, purifican el aire y 
+                aportan energía positiva a cada espacio del hogar.  
+            </p>
+            <p>
+                Cada flor posee una esencia única, una historia, un color que transmite emociones 
+                y una forma que simboliza armonía. Al cuidarlas, también cuidamos una parte de 
+                nosotros mismos, porque verlas crecer es un recordatorio de paciencia, dedicación 
+                y amor.
+            </p>
+            <p>
+                En Paraíso Jazu creemos que cada hogar merece un toque de vida natural, un espacio 
+                donde la naturaleza sea parte del día a día. Ya sea una flor exótica o una humilde 
+                planta de jardín, todas tienen la capacidad de llenar tu entorno de belleza y paz.
+            </p>
+
+            <button class="btn" onclick="mostrar('blog')">CONOCE MÁS</button>
+        </section>
+
+        <!-- BLOG -->
+        <section id="blog" class="pagina oculto">
+            <h2>Orquídeas</h2>
+
+            <img src="orquidea.jpg" class="img-blog">
+
+            <p>
+                Las orquídeas están disponibles en casi todos los colores del arcoíris, excepto el azul 
+                verdadero. Aunque existe una especie azulada, es extremadamente rara y se considera un 
+                símbolo de espiritualidad, tranquilidad y meditación.
+            </p>
+
+            <img src="girasol.jpg" class="img-blog">
+
+            <p>
+                Los girasoles son conocidos por seguir la luz del sol durante el día, un fenómeno llamado heliotropismo. 
+                Representan la energía, alegría, positivismo y vitalidad. 
+                Su color amarillo brillante simboliza felicidad y luz en el hogar, siendo una de las flores más elegidas para transmitir buenos deseos y optimismo.
+            </p>
+
+            <img src="lycoris.jpg" class="img-blog">
+
+            <p>
+                La Lycoris es una flor misteriosa, también llamada “flor del infierno” o “flor mágica”. 
+                Tiene pétalos rojos o rosados que parecen llamaradas. 
+                En la cultura oriental simboliza renacimiento, despedida y esperanza. 
+                Es una flor muy rara, lo que la convierte en una especie muy valorada por coleccionistas y amantes de las plantas exóticas.
+            </p>
+
+            <img src="rosa.jpg" class="img-blog">
+
+            <p>
+                La rosa roja es el símbolo universal del amor y la pasión. 
+                Desde tiempos antiguos ha sido usada para expresar sentimientos profundos de cariño, respeto y admiración. 
+                Su fragancia y elegancia hacen que sea una de las flores más regaladas en el mundo. También simboliza belleza clásica, valentía y fidelidad.
+            </p>
+
+            <img src="tulipan.jpg" class="img-blog">
+
+            <p>
+                El tulipán amarillo representa alegría, amistad y esperanza. 
+                Sus pétalos suaves y vibrantes reflejan libertad emocional y renovación. 
+                Es muy usado para decorar espacios debido a su forma simétrica y su significado positivo. 
+                Además, se asocia con la llegada de la primavera y nuevos comienzos.
+            </p>
+
+            <img src="lavanda.jpg" class="img-blog">
+
+            <p>
+                La lavanda es una de las flores aromáticas más populares. 
+                Su color violeta y su fragancia relajante la convierten en una planta perfecta para transmitir paz y armonía. 
+                Representa tranquilidad, pureza y protección. También se utiliza en aromaterapia gracias a sus propiedades calmantes y su capacidad para disminuir el estrés.
+            </p>
+
+            <img src="hortensia.jpg" class="img-blog">
+
+            <p>
+                La hortensia azul es famosa por sus pétalos abundantes y su color único. 
+                Representa gratitud, sensibilidad y perdón. 
+                Su tonalidad azulada transmite serenidad y profundidad emocional. 
+                Es ideal para decoración interior debido a su forma esférica y su belleza llamativa.
+            </p>
+        </section>
+
+        <!-- TIENDA -->
+        <section id="tienda" class="pagina oculto">
+            <h2>Tienda</h2>
+
+            <div class="producto">
+                <img src="girasol.jpg">
+                <h3>Girasol</h3>
+                <p>$400</p>
+                <button onclick="agregarCarrito('Girasol', 400)">AÑADIR AL CARRITO</button>
+            </div>
+
+            <div class="producto">
+                <img src="orquidea.jpg">
+                <h3>Orquídea</h3>
+                <p>$750</p>
+                <button onclick="agregarCarrito('Orquídea', 750)">AÑADIR AL CARRITO</button>
+            </div>
+
+            <div class="producto">
+                <img src="lycoris.jpg">
+                <h3>Lycoris</h3>
+                <p>$1350</p>
+                <button onclick="agregarCarrito('Lycoris', 1350)">AÑADIR AL CARRITO</button>
+            </div>
+
+            <div class="producto">
+                <img src="rosa.jpg">
+                <h3>Rosa Roja</h3>
+                <p>$250</p>
+                <button onclick="agregarCarrito('Rosa Roja', 250)">AÑADIR AL CARRITO</button>
+            </div>
+
+            <div class="producto">
+                <img src="tulipan.jpg">
+                <h3>Tulipán Amarillo</h3>
+                <p>$320</p>
+                <button onclick="agregarCarrito('Tulipán Amarillo', 320)">AÑADIR AL CARRITO</button>
+            </div>
+
+            <div class="producto">
+                <img src="lavanda.jpg">
+                <h3>Lavanda</h3>
+                <p>$280</p>
+                <button onclick="agregarCarrito('Lavanda', 280)">AÑADIR AL CARRITO</button>
+            </div>
+
+            <div class="producto">
+                <img src="hortensia.jpg">
+                <h3>Hortensia Azul</h3>
+                <p>$900</p>
+                <button onclick="agregarCarrito('Hortensia Azul', 900)">AÑADIR AL CARRITO</button>
+            </div>
+
+        </section>
+
+        <!-- CARRITO -->
+        <section id="carrito" class="pagina oculto">
+            <h2>Carrito</h2>
+
+            <ul id="listaCarrito"></ul>
+            <p id="total"></p>
+
+            <button class="btn" onclick="vaciarCarrito()">VACIAR CARRITO</button>
+        </section>
+
+        <!-- REGISTRO -->
+        <section id="registro" class="pagina oculto">
+            <h2>Registro</h2>
+
+            <form id="formRegistro">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="email" id="email" placeholder="E-mail" required>
+                <input type="password" id="pass" placeholder="Contraseña" required>
+                <input type="text" id="cp" placeholder="Código Postal">
+                <input type="text" id="direccion" placeholder="Dirección">
+                <button class="btn">Aceptar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
